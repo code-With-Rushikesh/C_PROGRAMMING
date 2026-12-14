@@ -1,0 +1,39 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+////////////////////////////////////////////////////////////////////////////////////
+//
+// Function Name : Display
+// Description   : Recursively display star pattern (* * * * *)
+// Input         : None
+// Output        : Star pattern
+// Author        : Rushikesh Mahesh Suryawanshi
+// Date          : 15/12/2026
+//
+////////////////////////////////////////////////////////////////////////////////////
+
+void Display(int iNO)
+{
+    static int icnt = 1;
+
+    if(icnt <= 5)
+    {
+        icnt++;
+        printf("*\t");
+        Display(5);
+    }
+}
+
+////////////////////////////////////////////////////////////////////////////////////
+//
+//  Entry point Of The Application
+//
+////////////////////////////////////////////////////////////////////////////////////
+
+int main()
+{
+    Display(5);
+
+    return EXIT_SUCCESS;
+    
+}
